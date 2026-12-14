@@ -9,7 +9,7 @@
 # multi-arch manifest-list digests published by MCR; the build resolves the
 # linux/amd64 variant. Update them (and the NuGet lock file) via Dependabot
 # rather than editing tags by hand.
-FROM mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:90e7fd8e883c907d946b623372587fbca8c4f89e10823881f38409610c907fde AS build
 WORKDIR /source
 
 # Restore is locked to the checked-in NuGet lock file (packages.lock.json) so a
